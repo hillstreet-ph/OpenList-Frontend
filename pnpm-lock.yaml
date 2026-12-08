@@ -191,7 +191,7 @@ importers:
         version: 2.0.5
       '@vitejs/plugin-legacy':
         specifier: ^8.2.3
-        version: 8.2.3(terser@5.48.0)(vite@8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1))
+        version: 8.2.3(terser@5.51.4)(vite@8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1))
       cross-env:
         specifier: ^10.1.0
         version: 10.1.0
@@ -224,16 +224,16 @@ importers:
         version: 11.0.5
       vite:
         specifier: ^8.3.5
-        version: 8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1)
+        version: 8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1)
       vite-plugin-dynamic-base:
         specifier: ^1.4.1
-        version: 1.4.1(patch_hash=c69f39930b54b1fa4a59b7d2489872deefef64760ef376e1d8776e1eea37b8b6)(vite@8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1))
+        version: 1.4.1(patch_hash=c69f39930b54b1fa4a59b7d2489872deefef64760ef376e1d8776e1eea37b8b6)(vite@8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1))
       vite-plugin-solid:
         specifier: ^2.11.14
-        version: 2.11.14(solid-js@1.9.17)(vite@8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1))
+        version: 2.11.14(solid-js@1.9.17)(vite@8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1))
       vite-plugin-static-copy:
         specifier: ^3.4.0
-        version: 3.4.0(vite@8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1))
+        version: 3.4.0(vite@8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1))
 
 packages:
 
@@ -1767,11 +1767,6 @@ packages:
   '@vue/shared@3.5.26':
     resolution: {integrity: sha512-7Z6/y3uFI5PRoKeorTOSXKcDj0MSasfNNltcslbFrPpcw6aXRUALq4IfJlaTRspiWIUOEZbrpM+iQGmCOiWe4A==}
 
-  acorn@8.16.0:
-    resolution: {integrity: sha512-UVJyE9MttOsBQIDKw1skb9nAwQuR5wuGD3+82K6JgJlm/Y+KI92oNsMNGZCYdDsVtRHSak0pcV5Dno5+4jh9sw==}
-    engines: {node: '>=0.4.0'}
-    hasBin: true
-
   acorn@8.19.0:
     resolution: {integrity: sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==}
     engines: {node: '>=0.4.0'}
@@ -3244,8 +3239,8 @@ packages:
   tailwind-merge@3.4.0:
     resolution: {integrity: sha512-uSaO4gnW+b3Y2aWoWfFpX62vn2sR3skfhbjsEnaBI81WD1wBLlHZe5sWf0AqjksNdYTbGBEd0UasQMT3SNV15g==}
 
-  terser@5.48.0:
-    resolution: {integrity: sha512-J/9An6vs9Us6wKRriSFXBWdRZapREHqFzdNUKk0pmu804EMR6dr6winwo7e5JDxN4xahxQsuysyYFwlwj4XN/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -5164,7 +5159,7 @@ snapshots:
 
   '@viselect/vanilla@3.10.1': {}
 
-  '@vitejs/plugin-legacy@8.2.3(terser@5.48.0)(vite@8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1))':
+  '@vitejs/plugin-legacy@8.2.3(terser@5.51.4)(vite@8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/plugin-transform-dynamic-import': 7.29.7(@babel/core@7.29.7)
@@ -5178,8 +5173,8 @@ snapshots:
       magic-string: 1.1.0
       regenerator-runtime: 0.14.1
       systemjs: 6.15.1
-      terser: 5.48.0
-      vite: 8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1)
+      terser: 5.51.4
+      vite: 8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -5236,8 +5231,6 @@ snapshots:
       vue: 3.5.26(typescript@5.9.3)
 
   '@vue/shared@3.5.26': {}
-
-  acorn@8.16.0: {}
 
   acorn@8.19.0: {}
 
@@ -6967,10 +6960,10 @@ snapshots:
 
   tailwind-merge@3.4.0: {}
 
-  terser@5.48.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
-      acorn: 8.16.0
+      acorn: 8.19.0
       commander: 2.20.3
       source-map-support: 0.5.21
 
@@ -7097,15 +7090,15 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.2
 
-  vite-plugin-dynamic-base@1.4.1(patch_hash=c69f39930b54b1fa4a59b7d2489872deefef64760ef376e1d8776e1eea37b8b6)(vite@8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1)):
+  vite-plugin-dynamic-base@1.4.1(patch_hash=c69f39930b54b1fa4a59b7d2489872deefef64760ef376e1d8776e1eea37b8b6)(vite@8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1)):
     dependencies:
       '@swc/core': 1.12.14
       node-html-parser: 5.4.2
-      vite: 8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1)
+      vite: 8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@swc/helpers'
 
-  vite-plugin-solid@2.11.14(solid-js@1.9.17)(vite@8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1)):
+  vite-plugin-solid@2.11.14(solid-js@1.9.17)(vite@8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1)):
     dependencies:
       '@babel/core': 7.29.7
       '@types/babel__core': 7.20.5
@@ -7113,20 +7106,20 @@ snapshots:
       merge-anything: 5.1.7
       solid-js: 1.9.17
       solid-refresh: 0.6.3(solid-js@1.9.17)
-      vite: 8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1)
-      vitefu: 1.1.1(vite@8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1))
+      vite: 8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1)
+      vitefu: 1.1.1(vite@8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1))
     transitivePeerDependencies:
       - supports-color
 
-  vite-plugin-static-copy@3.4.0(vite@8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1)):
+  vite-plugin-static-copy@3.4.0(vite@8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1)):
     dependencies:
       chokidar: 3.6.0
       p-map: 7.0.4
       picocolors: 1.1.1
       tinyglobby: 0.2.15
-      vite: 8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1)
+      vite: 8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1)
 
-  vite@8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1):
+  vite@8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -7136,12 +7129,12 @@ snapshots:
     optionalDependencies:
       '@types/node': 24.19.2
       fsevents: 2.3.3
-      terser: 5.48.0
+      terser: 5.51.4
       yaml: 2.9.1
 
-  vitefu@1.1.1(vite@8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1)):
+  vitefu@1.1.1(vite@8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1)):
     optionalDependencies:
-      vite: 8.3.5(@types/node@24.19.2)(terser@5.48.0)(yaml@2.9.1)
+      vite: 8.3.5(@types/node@24.19.2)(terser@5.51.4)(yaml@2.9.1)
 
   vue@3.5.26(typescript@5.9.3):
     dependencies:
